@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 15px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        h1 {
+            margin-top: 30px;
+            font-size: 40px;
+        }
+
+        p {
+            max-width: 800px;
+            margin: 20px auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* PLANET GRID */
+        .planet-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px;
+        }
+
+        /* PLANET CARD */
+        .planet {
+            width: 250px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .planet:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+        }
+
+        .planet img {
+            width: 120px;
+            margin-bottom: 15px;
+        }
+
+        .planet h2 {
+            margin: 10px 0;
+            color: gold;
+        }
+
+        /* FLOATING ANIMATION */
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="planets.html">Planets</a>
+        <a href="star%26glaexies.html">Stars & Galaxies</a>
+        <a href="spacemissions.html">Space Missions</a>
+    </nav>
+
+    <h1>Planets in Our Solar System</h1>
+    <p>
+        Explore the fascinating planets that make up our solar system,
+        from the scorching surface of Mercury to the icy realms of Neptune.
+    </p>
+
+    <!-- PLANET CARDS -->
+    <div class="planet-container">
+
+        <div class="planet">
+            <img src="https://pngimg.com/uploads/sun/sun_PNG13424.png">
+            <h2>Sun</h2>
+            <p>The Sun is the star at the center of our solar system.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://p.turbosquid.com/ts-thumb/6b/gVn3gI/8rAMYGdD/7/jpg/1526885812/1920x1080/fit_q87/cb30e2245a5add8dbf492b62a457dfa87637625d/7.jpg">
+            <h2>Mercury</h2>
+            <p>The smallest planet and closest to the Sun.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://media.sketchfab.com/models/f0d1db71d38b4d669a4d5e0d8c6f1992/thumbnails/9d0640d1edf14debb17b61f974cbb813/e9333fa7008e49919c840943935a7ec7.jpeg">
+            <h2>Venus</h2>
+            <p>The hottest planet with thick toxic atmosphere.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://pngimg.com/uploads/earth/earth_PNG39.png">
+            <h2>Earth</h2>
+            <p>The only planet known to support life.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://www.shutterstock.com/image-illustration/mars-planet-rotation-among-stars-260nw-2622860773.jpg">
+            <h2>Mars</h2>
+            <p>The red planet with the largest volcano.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://media.sketchfab.com/models/469e0291c5ef4d88bef8f65c0849ce69/thumbnails/5142427aca6c4f509386467d4fcc98ed/daadda1f8cf840b181820b1dd74871df.jpeg">
+            <h2>Jupiter</h2>
+            <p>The largest planet in the solar system.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR24ivvt4qNl776GZKTrxERlon8Q2dr2HVAFA&s">
+            <h2>Saturn</h2>
+            <p>Famous for its beautiful rings.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuGOIAvX01at2HQqIAxjzCs-Kal2VN2uaLqQ&s">
+            <h2>Uranus</h2>
+            <p>An ice giant that rotates on its side.</p>
+        </div>
+
+        <div class="planet">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5CIZH-NsiIxn3KT4U3MvFrQBAHGuNtsB7Pw&s">
+            <h2>Neptune</h2>
+            <p>The coldest and windiest planet.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

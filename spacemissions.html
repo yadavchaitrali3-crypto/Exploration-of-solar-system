@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Missions</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-top: 30px;
+        }
+
+        p {
+            max-width: 900px;
+            margin: 20px auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* CARD CONTAINER */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px;
+        }
+
+        /* CARD */
+        .card {
+            width: 260px;
+            background: rgba(255,255,255,0.05);
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 15px;
+            padding: 20px;
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px rgba(255,215,0,0.6);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="planets.html">Planets</a>
+        <a href="star%26glaexies.html">Stars & Galaxies</a>
+        <a href="spacemissions.html">Space Missions</a>
+    </nav>
+
+    <h1>Space Missions</h1>
+    <p>
+        Space missions help humanity explore the universe, understand distant planets,
+        study stars, and push the boundaries of science and technology.
+        From the Moon to Mars, each mission is a step toward the future.
+    </p>
+
+    <!-- MISSION CARDS -->
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF_DLp2NE_Q5S067DPc2rUwGEtR_qaBrPN2A&s">
+            <h2>Apollo 11</h2>
+            <p>
+                Apollo 11 was the first mission to land humans on the Moon in 1969.
+                Neil Armstrong became the first person to walk on the lunar surface.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://www.nasa.gov/wp-content/uploads/2023/03/mars-rover.jpg">
+            <h2>Mars Rover</h2>
+            <p>
+                Mars rovers like Curiosity and Perseverance explore the surface of Mars
+                to study its climate, geology, and search for signs of life.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://ichef.bbci.co.uk/news/480/cpsprodpb/2FCF/production/_111493221_s125e012033_1.jpg.webp">
+            <h2>Hubble Telescope</h2>
+            <p>
+                The Hubble Space Telescope orbits Earth and captures stunning images
+                of galaxies, nebulae, and distant stars.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.indianexpress.com/2023/09/ISRO-Chandrayaan-3-lander-20230906.jpg">
+            <h2>Chandrayaan-3</h2>
+            <p>
+                Chandrayaan-3 is India’s lunar mission by ISRO that successfully
+                landed near the Moon’s south pole in 2023.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnemSwn4KGajtR42yAhHNwIMIw6IUZd9UCQ&s">
+            <h2>International Space Station</h2>
+            <p>
+                The ISS is a space laboratory where astronauts from different countries
+                conduct scientific experiments in microgravity.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/outreach/migrated/2022/STScI-01G3ES9T2ZSNNK79CSVAHBV16H.jpg">
+            <h2>James Webb Telescope</h2>
+            <p>
+                The James Webb Space Telescope studies the early universe and looks deeper
+                into space than any telescope before.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

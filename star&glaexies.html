@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stars & Galaxies</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: rgba(0,0,0,0.6);
+            padding: 15px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-top: 30px;
+        }
+
+        p {
+            max-width: 900px;
+            margin: 20px auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* CARD CONTAINER */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 40px;
+        }
+
+        /* CARD */
+        .card {
+            width: 260px;
+            background: rgba(255,255,255,0.05);
+            border: 2px solid rgba(255,255,255,0.2);
+            border-radius: 15px;
+            padding: 20px;
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px rgba(255,215,0,0.6);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card h2 {
+            color: gold;
+            margin-bottom: 10px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="planets.html">Planets</a>
+        <a href="star%26glaexies.html">Stars & Galaxies</a>
+        <a href="spacemissions.html">Space Missions</a>
+    </nav>
+
+    <h1>Stars & Galaxies</h1>
+    <p>
+        Stars and galaxies are the building blocks of the universe.
+        From shining stars like our Sun to massive galaxies containing billions of stars,
+        the universe is vast, mysterious, and beautiful.
+    </p>
+
+    <!-- CARDS -->
+    <div class="card-container">
+
+        <div class="card">
+            <img src="https://static.vecteezy.com/system/resources/previews/002/190/503/large_2x/fractal-night-sky-with-shining-stars-in-3d-illustration-free-photo.jpg">
+            <h2>Stars</h2>
+            <p>
+                Stars are giant glowing balls of gas made mostly of hydrogen and helium.
+                They produce light and heat through nuclear fusion.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://static.tweaktown.com/news/6/6/66846_01_call-duty-modern-warfare-cross-platform-smooth-20v20_full.jpg">
+            <h2>Milky Way</h2>
+            <p>
+                The Milky Way is our home galaxy. It contains billions of stars,
+                planets, and solar systems including our own.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaRo5nuN0fm1KW5WS8nQArSr2M0OMCLAo0Tg&s">
+            <h2>Spiral Galaxies</h2>
+            <p>
+                Spiral galaxies have beautiful arms winding around a bright center.
+                The Milky Way is a spiral galaxy.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI8-XPBNs_FvmWLEWOKu9fOopG5GVTJxCxlA&s">
+            <h2>Elliptical Galaxies</h2>
+            <p>
+                Elliptical galaxies are round or oval in shape and contain mostly older stars.
+                They have little gas and dust.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwnZHr2g4OvTVAniEEYwtpgI9B6BJ5mH3zFQ&s>">
+            <h2>Irregular Galaxies</h2>
+            <p>
+                These galaxies have no fixed shape and are often formed due to collisions
+                with other galaxies.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxT89ur7O-ERxr1tIHAb9Utrq_5lBT5iJbWA&s  ">
+            <h2>Nebulae</h2>
+            <p>
+                Nebulae are clouds of gas and dust where new stars are born.
+                They are some of the most colorful objects in space.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
